@@ -45,23 +45,12 @@ public class MainApp
 
         //turtle.drop("src/main/resources/tortuga-ninja.png", 250); adding a pic
         
-        //square
-//        turtle.setDelay(0.005);
-//        for (int i = 0; i < 4; i++){
-//            turtle.turnRight(90);
-//            turtle.forward();
-//        }
 
         double radio = 100;
         //The arc length formula is: 1° = 2πr / 360
         double step = 2 * Math.PI * radio / 360;
 
-        // circle
-//        turtle.setDelay(0.005);
-//        for (int i = 0; i < 360; i++) {
-//            turtle.forward(step);
-//            turtle.turnRight(1);
-//        }
+
 
         //parts
         Turtle turtle2 = new Turtle(world,-70, -80);
