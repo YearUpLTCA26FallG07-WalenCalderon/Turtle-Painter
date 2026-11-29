@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="turtle-painter-uml" name="Turtle Painter UML">
+    <mxGraphModel dx="1480" dy="1450" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1490" pageHeight="1447" math="0" shadow="0" background="#121212">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="main" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="452" y="92" width="174" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="main-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="main-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="main-title" value="Main" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="main-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="0" y="28" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="main-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="0" y="61" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="main-attributes" value="+ field: type" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="5" y="32" width="164" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="main-methods" value="&lt;u&gt;+ main(String[] args) : void&lt;/u&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="main" connectable="0">
+          <mxGeometry x="5" y="63" width="164" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="9" y="298" width="174" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-title" value="Turtle" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="0" y="28" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="0" y="60" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-attributes" value="+ field: type" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="5" y="32" width="164" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="turtle-methods" value="+ forward(double d) : void&lt;br&gt;+ turnRight(double degrees) : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="turtle" connectable="0">
+          <mxGeometry x="5" y="62" width="164" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="world" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="257" y="298" width="174" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="world-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="world-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="world-title" value="World" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="world-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="0" y="28" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="world-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="0" y="60" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="world-attributes" value="+ field: type" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="5" y="32" width="164" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="world-methods" value="+ saveAs(String filename) : void&lt;br&gt;+ erase() : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="world" connectable="0">
+          <mxGeometry x="5" y="62" width="164" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="781" y="298" width="174" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="paintable" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="paintable" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable-title" value="Paintable&lt;br&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="paintable" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="paintable" connectable="0">
+          <mxGeometry x="0" y="44" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable-methods" value="+ paint(Graphics g) : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="paintable" connectable="0">
+          <mxGeometry x="5" y="46" width="164" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="shape" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="776" y="654" width="174" height="163" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="163" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-title" value="Shape&lt;br&gt;&amp;lt;&amp;lt;Abstract&amp;gt;&amp;gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="0" y="44" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="0" y="123" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-attributes" value="- turtle : Turtle&lt;br&gt;- location : Point&lt;br&gt;- color : String&lt;br&gt;- width : int" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="5" y="48" width="164" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-methods" value="+ paint(Graphics g) : void&lt;br&gt;&lt;i&gt;# drawOutlines() : void&lt;/i&gt;&lt;br&gt;//getters and setters" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="shape" connectable="0">
+          <mxGeometry x="5" y="125" width="164" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="495" y="1118" width="174" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="triangle" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="triangle" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle-title" value="Triangle" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="triangle" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="triangle" connectable="0">
+          <mxGeometry x="0" y="29" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="triangle" connectable="0">
+          <mxGeometry x="0" y="32" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="triangle-methods" value="+ drawOutlines() : void&lt;br&gt;+ shape() : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="triangle" connectable="0">
+          <mxGeometry x="5" y="34" width="164" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="circle" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="711" y="1216" width="174" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-title" value="Circle" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="0" y="28" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="0" y="83" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-attributes" value="- radio : double&lt;br&gt;- step : double" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="5" y="32" width="164" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="circle-methods" value="+ drawOutlines() : void&lt;br&gt;+ shape() : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="circle" connectable="0">
+          <mxGeometry x="5" y="85" width="164" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="square" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="948" y="1216" width="174" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="square-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="square" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="square-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="square" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="square-title" value="Square" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="square" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="square-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="square" connectable="0">
+          <mxGeometry x="0" y="28" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="square-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="square" connectable="0">
+          <mxGeometry x="0" y="32" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="square-methods" value="+ drawOutlines() : void&lt;br&gt;+ shape() : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="square" connectable="0">
+          <mxGeometry x="5" y="34" width="164" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="1118" width="174" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon-frame" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="hexagon" connectable="0">
+          <mxGeometry x="0" y="0" width="174" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon-header-fill" value="" style="shape=rectangle;rounded=0;fillColor=#121212;strokeColor=none;" vertex="1" parent="hexagon" connectable="0">
+          <mxGeometry x="1" y="1" width="172" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon-title" value="Hexagon" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="hexagon" connectable="0">
+          <mxGeometry x="2" y="1" width="170" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon-divider-header" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="hexagon" connectable="0">
+          <mxGeometry x="0" y="29" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon-divider-fields" value="" style="shape=line;strokeColor=#bcbcbc;strokeWidth=1;" vertex="1" parent="hexagon" connectable="0">
+          <mxGeometry x="0" y="32" width="174" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hexagon-methods" value="+ drawOutlines() : void&lt;br&gt;+ shape() : void" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="hexagon" connectable="0">
+          <mxGeometry x="5" y="34" width="164" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="forms" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="181" y="185" width="77" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="forms-tab" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;fillColor=#121212;" vertex="1" parent="forms" connectable="0">
+          <mxGeometry x="0" y="0" width="45" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="forms-body" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;fillColor=#121212;" vertex="1" parent="forms" connectable="0">
+          <mxGeometry x="0" y="15" width="77" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="forms-name" value="Forms" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="forms" connectable="0">
+          <mxGeometry x="0" y="15" width="77" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="shapes" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="829" y="190" width="77" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="shapes-tab" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;fillColor=#121212;" vertex="1" parent="shapes" connectable="0">
+          <mxGeometry x="0" y="0" width="45" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="shapes-body" value="" style="shape=rectangle;rounded=0;html=1;fillColor=none;strokeColor=#bcbcbc;strokeWidth=1;fillColor=#121212;" vertex="1" parent="shapes" connectable="0">
+          <mxGeometry x="0" y="15" width="77" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="shapes-name" value="Shapes" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;spacing=0;fontColor=#ffffff;fontFamily=Helvetica;fontSize=13;fontStyle=1;" vertex="1" parent="shapes" connectable="0">
+          <mxGeometry x="0" y="15" width="77" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="implements" value="Implements" style="rhombus;html=1;whiteSpace=wrap;fillColor=#121212;strokeColor=#bcbcbc;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="797" y="525" width="131" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="extends" value="Extends" style="rhombus;html=1;whiteSpace=wrap;fillColor=#121212;strokeColor=#bcbcbc;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="803" y="913" width="130" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="main-forms" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.000000;exitY=0.500000;exitPerimeter=0;entryX=0.571429;entryY=0.000000;entryPerimeter=0;" edge="1" source="main" target="forms" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="157" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="main-shapes" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=1.000000;exitY=0.500000;exitPerimeter=0;entryX=0.571429;entryY=0.000000;entryPerimeter=0;" edge="1" source="main" target="shapes" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="873" y="157" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="forms-turtle" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.506494;exitY=1.000000;exitPerimeter=0;entryX=0.459770;entryY=0.000000;entryPerimeter=0;" edge="1" source="forms" target="turtle" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="269" />
+              <mxPoint x="89" y="269" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="forms-world" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.506494;exitY=1.000000;exitPerimeter=0;entryX=0.500000;entryY=0.000000;entryPerimeter=0;" edge="1" source="forms" target="world" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="269" />
+              <mxPoint x="344" y="269" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="shapes-paintable" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.506494;exitY=1.000000;exitPerimeter=0;entryX=0.500000;entryY=0.000000;entryPerimeter=0;" edge="1" source="shapes" target="paintable" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paintable-implements" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.419540;exitY=1.000000;exitPerimeter=0;entryX=0.496183;entryY=0.000000;entryPerimeter=0;" edge="1" source="paintable" target="implements" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="854" y="449" />
+              <mxPoint x="862" y="449" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="implements-shape" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.496183;exitY=1.000000;exitPerimeter=0;entryX=0.494253;entryY=0.000000;entryPerimeter=0;" edge="1" source="implements" target="shape" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="shape-extends" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.494253;exitY=1.000000;exitPerimeter=0;entryX=0.500000;entryY=0.000000;entryPerimeter=0;" edge="1" source="shape" target="extends" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="862" y="866" />
+              <mxPoint x="868" y="866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="extends-triangle" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.500000;exitY=1.000000;exitPerimeter=0;entryX=0.500000;entryY=0.000000;entryPerimeter=0;" edge="1" source="extends" target="triangle" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="868" y="1049" />
+              <mxPoint x="582" y="1049" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="extends-circle" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.500000;exitY=1.000000;exitPerimeter=0;entryX=0.500000;entryY=0.000000;entryPerimeter=0;" edge="1" source="extends" target="circle" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="868" y="1097" />
+              <mxPoint x="798" y="1097" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="extends-square" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.500000;exitY=1.000000;exitPerimeter=0;entryX=0.500000;entryY=0.000000;entryPerimeter=0;" edge="1" source="extends" target="square" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="868" y="1097" />
+              <mxPoint x="1035" y="1097" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="extends-hexagon" value="" style="noEdgeStyle=1;rounded=0;html=1;endArrow=classic;endFill=1;endSize=6;strokeColor=#f6a29d;strokeWidth=1.2;exitX=0.500000;exitY=1.000000;exitPerimeter=0;entryX=0.494253;entryY=0.000000;entryPerimeter=0;" edge="1" source="extends" target="hexagon" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="868" y="987" />
+              <mxPoint x="1251" y="987" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

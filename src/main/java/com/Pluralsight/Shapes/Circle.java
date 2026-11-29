@@ -5,13 +5,11 @@ import com.Pluralsight.forms.Turtle;
 import java.awt.*;
 
 public class Circle extends Shape {
-    private double radius;
-    private double step ;
+    private final double step;
 
-    public Circle(Turtle turtle, Point location, String color, int width,double radius, double step) {
+    public Circle(Turtle turtle, Point location, String color, int width, double radius) {
         super(turtle, location, color, width);
-        this.radius = radius;
-        this.step = 2 * Math.PI * radius/ 360;
+        this.step = 2 * Math.PI * radius / 360;
     }
 
     @Override

@@ -6,12 +6,10 @@ import java.awt.*;
 
 public class Hexagon extends Shape {
 
-    private double sideLength;
-    private double angle;
+    private final double sideLength;
 
-    public Hexagon(Turtle turtle, Point location, String color, int width, double angle,  double sideLength) {
+    public Hexagon(Turtle turtle, Point location, String color, int width, double sideLength) {
         super(turtle, location, color, width);
-        this.angle =  angle;
         this.sideLength = sideLength;
     }
 
