@@ -14,7 +14,8 @@ public class Circle extends Shape {
         this.step = 2 * Math.PI * radius/ 360;
     }
 
-    public void drawSides(){
+    @Override
+    public void drawOutlines(){
         Turtle turtle = getTurtle();
         turtle.setDelay(0.005);
         for (int i = 0; i < 360; i++)  {
@@ -22,23 +23,8 @@ public class Circle extends Shape {
             turtle.turnRight(1);
         }
     }
-
     public void shape(){
-        drawSides();
+        drawOutlines();
     }
 
-    @Override
-    public void paint(Graphics g) {
-        Turtle turtle = getTurtle();
-        Color color = Color.decode(getColor());
-
-        turtle.penUp();
-        turtle.goTo(getLocation());
-        turtle.setHeading(0);
-        turtle.setColor(color);
-        turtle.setPenWidth(getWidth());
-        turtle.penDown();
-
-        drawSides();
-    }
 }

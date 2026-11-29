@@ -16,31 +16,20 @@ public class Triangle extends Shape {
 
     }
 
-    public void drawSides(){
+    @Override
+    public void drawOutlines(){
         Turtle turtle = getTurtle();
 
-        for (int side = 0; side < 4; side++) {
+        for (int side = 0; side < 3; side++) {
             turtle.forward(sideLength);
-            turtle.turnRight(90);
+            turtle.turnRight( 360.0 / 3);
         }
     }
 
     public void shape(){
-        drawSides();
+        drawOutlines();
     }
 
-    @Override
-    public void paint(Graphics g) {
-        Turtle turtle = getTurtle();
-        Color color = Color.decode(getColor());
 
-        turtle.penUp();
-        turtle.goTo(getLocation());
-        turtle.setHeading(0);
-        turtle.setColor(color);
-        turtle.setPenWidth(getWidth());
-        turtle.penDown();
 
-        drawSides();
-    }
 }

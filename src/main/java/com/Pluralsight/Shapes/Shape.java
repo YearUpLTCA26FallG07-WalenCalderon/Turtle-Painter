@@ -2,7 +2,7 @@ package com.Pluralsight.Shapes;
 
 import com.Pluralsight.forms.Turtle;
 
-import java.awt.Point;
+import java.awt.*;
 
 public abstract class Shape implements Paintable{
     private Turtle turtle;
@@ -16,6 +16,22 @@ public abstract class Shape implements Paintable{
         this.color = color;
         this.width = width;
     }
+
+    public void paint(Graphics g) {
+        Turtle turtle = getTurtle();
+        Color color = Color.decode(getColor());
+
+        turtle.penUp();
+        turtle.goTo(getLocation());
+        turtle.setHeading(0);
+        turtle.setColor(color);
+        turtle.setPenWidth(getWidth());
+        turtle.penDown();
+
+        drawOutlines();
+    }
+
+    protected abstract void drawOutlines();
 
 
     //setters and getters-----------------------------------------------------------------------------------------------|

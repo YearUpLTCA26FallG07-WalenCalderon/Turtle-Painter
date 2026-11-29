@@ -12,7 +12,8 @@ public class Square extends Shape {
         this.sideLength = sideLength;
     }
 
-    public void drawSides(){
+    @Override
+    public void drawOutlines(){
         Turtle turtle = getTurtle();
 
         for (int side = 0; side < 4; side++) {
@@ -22,21 +23,7 @@ public class Square extends Shape {
     }
 
     public void shape(){
-        drawSides();
+        drawOutlines();
     }
 
-    @Override
-    public void paint(Graphics g) {
-        Turtle turtle = getTurtle();
-        Color color = Color.decode(getColor());
-
-        turtle.penUp();
-        turtle.goTo(getLocation());
-        turtle.setHeading(0);
-        turtle.setColor(color);
-        turtle.setPenWidth(getWidth());
-        turtle.penDown();
-
-        drawSides();
-    }
 }
